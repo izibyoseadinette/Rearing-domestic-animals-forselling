@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IZIBYOSE Adinette | Domestic Animal Rearing & Export</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --brand-yellow: #FFD700;
+            --brand-orange: #FF8C00;
+            --brand-red: #D32F2F;
+        }
+
+        body {
+            font-family: 'Plus+Jakarta+Sans', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, var(--brand-orange), var(--brand-red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-brand-gradient {
+            background: linear-gradient(135deg, var(--brand-yellow), var(--brand-orange));
+        }
+
+        .animal-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            background: #f3f4f6; /* Fallback background */
+        }
+
+        .animal-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.3);
+        }
+
+        .animal-card img {
+            transition: transform 0.8s ease;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .animal-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .img-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 40%, transparent 100%);
+        }
+
+        .nav-link {
+            position: relative;
+            font-weight: 600;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--brand-orange);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translate(0, 0px); }
+            50% { transform: translate(0, 15px); }
+            100% { transform: translate(0, 0px); }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-xl border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex justify-between items-center h-24">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-brand-gradient rounded-2xl flex items-center justify-center text-white font-bold text-2xl shadow-lg transform rotate-3">I</div>
+                <div class="flex flex-col">
+                    <span class="font-black text-xl tracking-tighter uppercase leading-none">IZIBYOSE</span>
+                    <span class="text-orange-500 font-bold text-sm tracking-widest uppercase">Adinette</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm uppercase tracking-widest">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#livestock" class="nav-link">The Animals</a>
+                <a href="#purpose" class="nav-link">Impact</a>
+                <a href="#vision" class="nav-link">Export</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="https://wa.me/0732502395" class="bg-black text-white px-8 py-3 rounded-full font-bold hover:bg-orange-600 transition-all shadow-xl hover:shadow-orange-200">
+                WHATSAPP
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative pt-40 pb-20 lg:pt-56 lg:pb-32 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 py-2 px-4 rounded-full bg-orange-50 text-orange-600 font-bold text-xs mb-8 uppercase tracking-widest border border-orange-100">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span>
+                        </span>
+                        <span>Rubavu, Rwanda • Elite Rearing</span>
+                    </div>
+                    <h1 class="text-6xl lg:text-8xl font-black leading-[0.9] mb-8 text-gray-900 tracking-tighter">
+                        World Class <br/>
+                        <span class="gradient-text">Livestock.</span>
+                    </h1>
+                    <p class="text-xl text-gray-500 mb-12 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Supplying high-grade Dendo, Imbata, and premium livestock to the international hospitality market. Ethical rearing meets global trade standards.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <a href="#livestock" class="bg-orange-500 text-white px-10 py-5 rounded-2xl font-black text-lg hover:bg-orange-600 transition-all shadow-2xl shadow-orange-200 uppercase tracking-tighter">
+                            Explore Catalog
+                        </a>
+                        <a href="#contact" class="bg-gray-100 text-black px-10 py-5 rounded-2xl font-black text-lg hover:bg-black hover:text-white transition-all uppercase tracking-tighter">
+                            Get Quote
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&q=80&w=600" class="rounded-[2.5rem] shadow-2xl h-80 w-full object-cover" alt="Livestock">
+                            <img src="https://images.unsplash.com/photo-1546445317-29f4545e9d53?auto=format&fit=crop&q=80&w=600" class="rounded-[2.5rem] shadow-2xl h-48 w-full object-cover" alt="Cow">
+                        </div>
+                        <div class="space-y-4 pt-12">
+                            <img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&q=80&w=600" class="rounded-[2.5rem] shadow-2xl h-48 w-full object-cover" alt="Dendo">
+                            <img src="https://images.unsplash.com/photo-1555854816-1bb913ff1241?auto=format&fit=crop&q=80&w=600" class="rounded-[2.5rem] shadow-2xl h-80 w-full object-cover" alt="Imbata">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- LIVESTOCK GALLERY -->
+    <section id="livestock" class="py-32 bg-gray-50/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="text-5xl font-black mb-6 tracking-tighter uppercase">The <span class="text-orange-500">Collection</span></h2>
+                    <p class="text-gray-500 text-lg">Professionally reared domestic animals in Rubavu. Every animal is raised with international health standards for export and luxury hospitality.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- DENDO (TURKEY) -->
+                <div class="animal-card rounded-[3rem] h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&q=80&w=800" 
+                         alt="Dendo Turkey">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <span class="bg-orange-500 text-white text-[10px] font-black uppercase py-1.5 px-4 rounded-full w-fit mb-4">Export Prime</span>
+                        <h3 class="text-white text-3xl font-bold tracking-tight">Dendo (Turkey)</h3>
+                        <p class="text-gray-300 text-sm mt-3 leading-relaxed">High-grade turkeys reared for festive and luxury culinary markets.</p>
+                    </div>
+                </div>
+
+                <!-- IMBATA (DUCK) - NEW RELIABLE IMAGE -->
+                <div class="animal-card rounded-[3rem] h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1555854816-1bb913ff1241?auto=format&fit=crop&q=80&w=800" 
+                         alt="Imbata Duck">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <span class="bg-yellow-400 text-black text-[10px] font-black uppercase py-1.5 px-4 rounded-full w-fit mb-4">Chef's Choice</span>
+                        <h3 class="text-white text-3xl font-bold tracking-tight">Imbata (Duck)</h3>
+                        <p class="text-gray-300 text-sm mt-3 leading-relaxed">Pristine quality ducks raised in organic Rubavu wetlands.</p>
+                    </div>
+                </div>
+
+                <!-- PIG - NEW RELIABLE IMAGE -->
+                <div class="animal-card rounded-[3rem] h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&q=80&w=800" 
+                         alt="Pig">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <span class="bg-red-600 text-white text-[10px] font-black uppercase py-1.5 px-4 rounded-full w-fit mb-4">Volume Sales</span>
+                        <h3 class="text-white text-3xl font-bold tracking-tight">Pig</h3>
+                        <p class="text-gray-300 text-sm mt-3 leading-relaxed">Modern swine rearing facility focusing on meat quality and scale.</p>
+                    </div>
+                </div>
+
+                <!-- COW -->
+                <div class="animal-card rounded-[3rem] h-[500px]">
+                    <img src="https://images.unsplash.com/photo-1546445317-29f4545e9d53?auto=format&fit=crop&q=80&w=800" 
+                         alt="Cow">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <h3 class="text-white text-3xl font-bold tracking-tight">Cow</h3>
+                        <p class="text-gray-300 text-sm mt-3">Superior dairy and beef breeds from the lush hills of Rubavu.</p>
+                    </div>
+                </div>
+
+                <!-- GOAT -->
+                <div class="animal-card rounded-[3rem] h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&q=80&w=800" 
+                         alt="Goat">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <h3 class="text-white text-2xl font-bold tracking-tight">Goat</h3>
+                    </div>
+                </div>
+
+                <!-- RABBIT -->
+                <div class="animal-card rounded-[3rem] h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&q=80&w=800" 
+                         alt="Rabbit">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <h3 class="text-white text-2xl font-bold tracking-tight">Rabbit</h3>
+                    </div>
+                </div>
+
+                <!-- HEN -->
+                <div class="animal-card rounded-[3rem] h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&q=80&w=800" 
+                         alt="Hen">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <h3 class="text-white text-2xl font-bold tracking-tight">Hen</h3>
+                    </div>
+                </div>
+
+                <!-- SHEEP -->
+                <div class="animal-card rounded-[3rem] h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&q=80&w=800" 
+                         alt="Sheep">
+                    <div class="absolute inset-0 img-overlay flex flex-col justify-end p-10">
+                        <h3 class="text-white text-2xl font-bold tracking-tight">Sheep</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Impact Section -->
+    <section id="purpose" class="py-32 bg-white overflow-hidden border-b border-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-5xl font-black mb-8 leading-tight tracking-tighter uppercase italic">Empowering <br/><span class="text-orange-500">The Next Gen.</span></h2>
+                    <div class="space-y-8">
+                        <div class="p-8 bg-gray-50 rounded-[2rem] border border-gray-100 flex gap-6">
+                            <div class="w-14 h-14 bg-black text-white rounded-2xl flex items-center justify-center text-2xl flex-shrink-0">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">20 Youth Posters</h4>
+                                <p class="text-gray-500">I hire 20 local young people in Rubavu, giving them employment and professional skills in livestock management.</p>
+                            </div>
+                        </div>
+                        <div class="p-8 bg-orange-50 rounded-[2rem] border border-orange-100 flex gap-6">
+                            <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl flex-shrink-0">
+                                <i class="fas fa-hand-holding-heart"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Wealth Sharing Model</h4>
+                                <p class="text-gray-500">When an animal gives birth, the poster receives the newborn. This allows our youth to start their own family herds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative order-1 lg:order-2">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1000" class="rounded-[4rem] shadow-2xl floating" alt="Social Impact">
+                    <div class="absolute -top-10 -right-10 bg-yellow-400 p-10 rounded-[3rem] shadow-2xl text-center hidden lg:block">
+                        <p class="text-4xl font-black">20+</p>
+                        <p class="text-xs font-bold uppercase tracking-widest">Jobs Created</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section - UPDATED RELIABLE IMAGES -->
+    <section id="vision" class="py-32 bg-black text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="text-center mb-24">
+                <h2 class="text-6xl font-black mb-8 tracking-tighter uppercase italic">The Export <span class="text-orange-500">Future.</span></h2>
+                <p class="text-gray-400 text-xl max-w-3xl mx-auto leading-relaxed">
+                    Connecting Rwanda's rich agriculture to global markets. We are building the supply chain for international luxury hospitality.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group">
+                    <div class="mb-8 overflow-hidden rounded-[2.5rem] h-64 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60" alt="Hotel Export">
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Luxury Hotels</h4>
+                    <p class="text-gray-500">Preferred supplier for five-star hotel chains and high-end resorts.</p>
+                </div>
+                <div class="group">
+                    <div class="mb-8 overflow-hidden rounded-[2.5rem] h-64 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60" alt="Restaurant Supply">
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Global Restaurants</h4>
+                    <p class="text-gray-500">Custom orders of specialty meats for fine dining across borders.</p>
+                </div>
+                <div class="group">
+                    <div class="mb-8 overflow-hidden rounded-[2.5rem] h-64 border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-60" alt="Export Logistics">
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">Smart Logistics</h4>
+                    <p class="text-gray-500">Efficient, healthy, and ethical animal transport for international trade.</p>
+                </div>
+            </div>
+        </div>
+        <div class="absolute -bottom-20 -right-20 w-96 h-96 bg-orange-600/10 rounded-full blur-[120px]"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="bg-brand-gradient p-12 lg:p-24 rounded-[4rem] shadow-2xl grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h2 class="text-6xl font-black text-black mb-8 leading-none tracking-tighter">Let's Talk <br/>Business.</h2>
+                    <p class="text-black/70 text-xl mb-12 font-medium">Ready to place an order or discuss partnership? Adinette is ready to assist you.</p>
+                    
+                    <div class="space-y-6">
+                        <a href="tel:0798218362" class="flex items-center space-x-6 bg-white/20 p-6 rounded-3xl backdrop-blur-xl border border-white/30 hover:bg-white/40 transition-all group">
+                            <div class="w-14 h-14 bg-black text-white rounded-2xl flex items-center justify-center text-2xl group-hover:rotate-12 transition-transform">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-black uppercase text-black/50">Call Me Directly</p>
+                                <p class="text-2xl font-black">0798218362</p>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/0732502395" class="flex items-center space-x-6 bg-white/20 p-6 rounded-3xl backdrop-blur-xl border border-white/30 hover:bg-white/40 transition-all group">
+                            <div class="w-14 h-14 bg-green-600 text-white rounded-2xl flex items-center justify-center text-3xl group-hover:rotate-12 transition-transform">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-black uppercase text-black/50">WhatsApp Business</p>
+                                <p class="text-2xl font-black">0732502395</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-black text-white p-10 rounded-[3rem] flex flex-col justify-between h-64 shadow-xl">
+                        <i class="fab fa-instagram text-4xl text-orange-500"></i>
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Instagram</p>
+                            <p class="text-lg font-black">IZIBYOSE Adinette</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-10 rounded-[3rem] flex flex-col justify-between h-64 shadow-xl">
+                        <i class="fab fa-tiktok text-4xl text-black"></i>
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Tiktok</p>
+                            <p class="text-lg font-black">Addy Izzy</p>
+                        </div>
+                    </div>
+                    <div class="col-span-2 bg-white/50 backdrop-blur-md p-10 rounded-[3rem] border border-white flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-1">Email Inquiry</p>
+                            <p class="text-xl font-black truncate">izibyoseadinette@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center text-gray-400 text-xs font-bold tracking-widest uppercase">
+            <div class="flex items-center space-x-3 mb-6 md:mb-0">
+                <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center text-white">I</div>
+                <span class="text-black">IZIBYOSE Adinette</span>
+            </div>
+            <p>&copy; 2024 Domestic Rearing Project. All Rights Reserved.</p>
+            <p>Rubavu, Rwanda</p>
+        </div>
+    </footer>
+
+</body>
+</html>
